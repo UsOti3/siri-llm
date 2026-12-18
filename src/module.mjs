@@ -4,7 +4,7 @@ import { ENTRY_PATH, IMAGE_HOST, OAUTH_HOST, PATTERNS, SIRI_HOST } from "./const
 const NAME = "Siri 大模型";
 const AUTHOR = "baby";
 const HOMEPAGE = "https://github.com/SirilLM/siri-llm";
-const ICON = "https://raw.githubusercontent.com/SirilLM/siri-llm/main/icons/siri-llm.png";
+const ICON = "https://raw.githubusercontent.com/UsOti3/siri-llm/main/icons/siri-llm.png";
 const HOSTS = [SIRI_HOST, OAUTH_HOST, IMAGE_HOST];
 /** iOS 设置里「千问 > 反馈与申诉」打开的地址，会直接跳到设置面板（Stash 磁贴点一下就到） */
 const ENTRY_URL = `https://${OAUTH_HOST}${ENTRY_PATH}`;
@@ -101,7 +101,7 @@ export function renderLoon({ date, scriptBase = "" }) {
 		`#!desc=${WHAT}${MODELS}密钥和模型名可以在插件参数里填，也可以在设置面板里改：iOS 设置 > 千问 > 反馈与申诉。`,
 		`#!author=${AUTHOR}`,
 		"#!tag=AI",
-		"#!system=ios",
+		"#!system=iOS,iPadOS,macOS",
 		"#!loon_version=3.5.1(978)",
 		`#!homepage=${HOMEPAGE}`,
 		...(icon ? [`#!icon=${icon}`] : []),
